@@ -1,4 +1,4 @@
-### Colors:
+### Colors
 * aqua
 * black
 * blue
@@ -15,7 +15,7 @@
 * red
 * white
 * yellow
-### Styles:
+### Styles
 * bold
 * italic
 * magic
