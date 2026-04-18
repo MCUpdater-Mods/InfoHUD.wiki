@@ -1,5 +1,7 @@
 Welcome to the InfoHUD wiki!
 
+[Join us on Discord for assistance and suggestions!](https://discord.gg/EqQy7twEFb)
+
 InfoHUD is a highly customizable information overlay for Minecraft.  Information can be displayed in 8 different regions of the screen, with each region having offset options to allow for other mods to display information as well.
 
 Each region can display multiple lines of data, specified using tags and literal text.  Tags are denoted by using `${}` to wrap the name of the tag, with some tags also taking parameters that are specified using `:` as a separator.  These parameters can also contain embedded tags.
